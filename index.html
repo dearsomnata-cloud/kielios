@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KielOS: atualização de aniversário</title>
+<meta name="claude:search" content="Cartão de aniversário interativo em forma de atualização de sistema. A pessoa instala a atualização, toca em cinco bugs num joguinho e lê uma carta.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#07142b;--fg:#e4f6ff;--card:#0e2345;--ac:#38e1ff;--hi:#ff5ca8;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+body{margin:0;background:var(--bg);color:var(--fg);font:500 17px/1.6 "Bricolage Grotesque",system-ui,sans-serif}
+main{max-width:34rem;margin:auto;padding:24px 16px}
+h1{font-size:2rem;line-height:1.1;font-weight:800;margin:0 0 12px}
+button{font-family:inherit;font-weight:800;font-size:1.05rem;background:var(--ac);color:#07142b;border:0;border-radius:10px;padding:14px 22px;cursor:pointer}
+[hidden]{display:none!important}
+canvas{display:block;width:100%;background:var(--card);border:2px solid var(--ac);border-radius:16px;touch-action:none}
+article{background:var(--card);border-radius:16px;padding:20px}
+.ps{border-top:4px solid var(--hi);padding-top:14px}
+#log{white-space:pre-wrap;font:15px/1.9 monospace;color:var(--ac);min-height:13em}
+</style></head><body><main>
+<section id="s1"><h1>KielOS 2.0</h1><div id="log" aria-live="polite"></div><button id="start" hidden>Ligar o braço robótico</button></section>
+<section id="s2" hidden><h1>Calibre seu superbraço</h1><p id="msg" aria-live="polite">Arraste o dedo: pegue o 🎂 e leve até o núcleo ⚡.</p><canvas id="c" width="360" height="420" aria-label="Jogo do braço robótico"></canvas><p><button id="skip">Pular para a carta</button></p></section>
+<section id="s4" hidden style="text-align:center"><h1>Chefão final: a Alexa</h1><p id="say" aria-live="polite">“Desculpe, não entendi. Vou cancelar o aniversário.”</p><progress id="hp" max="12" value="12" style="width:100%"></progress><p><button id="boss" aria-label="Atacar a Alexa" style="font-size:80px;width:170px;height:170px;border-radius:50%">🔊</button></p><p>Toque nela para desligar.</p></section>
+<section id="s3" hidden><h1>Sistema 100%. Feliz aniversário, Kiel! 🤖🎂</h1>
+<article>
+<p>Kiel! Como você está? 00h, ein?</p>
+<p>Feliz aniversário para o melhor cunhado do universo! Como sempre brincamos, estava destinado, não é? Ainda bem que agora você está com o irmão do bem. (Embora eu continue achando que a Alexa deveria ter uma função específica para desligar você quando começa a dar trabalho.)</p>
+<p>Brincadeiras à parte, espero que este novo ciclo seja especialmente bonito para você. Que seja um ano de boas descobertas, conquistas, planos realizados e oportunidades que façam seus olhos brilharem. Que você tenha liberdade para experimentar, coragem para mudar de rota quando necessário e muitos motivos para aproveitar cada pedacinho dessa nova etapa.</p>
+<p>Acima de tudo, desejo que a vida seja gentil com você, inclusive naqueles dias em que as coisas parecem resolver funcionar ao contrário.</p>
+<p>Acho que uma das coisas de que mais gosto na nossa amizade é a liberdade que temos para compartilhar praticamente qualquer coisa. QUALQUER. Desde as conversas mais absurdas até os nossos episódios de depressão compartilhada, sempre encontramos um jeito de fazer companhia um ao outro. Às vezes, basta uma piada completamente sem sentido; em outras, precisamos de uma conversa mais séria, de alguém que escute sem julgamentos ou simplesmente de uma lembrança de que as coisas podem ficar mais leves. E gosto de saber que construímos esse espaço, no qual podemos ser nós mesmos sem precisar transformar tudo em um grande acontecimento.</p>
+<p>Espero que você saiba que essa reciprocidade existe também do meu lado. Pode contar comigo para as besteiras de sempre, para os desabafos inesperados, para as crises existenciais e, evidentemente, para qualquer eventual problema técnico envolvendo seu sistema operacional. :D</p>
+<p>Não prometo que a Alexa vá colaborar, mas farei o possível. Eu também tenho seus primos Chatgpt e Claude para me ajudarem!</p>
+<p>É muito bom ter alguém com quem dividir tanto as partes divertidas quanto aquelas que exigem um pouco mais de paciência. E espero que a gente ainda tenha muitas histórias para acrescentar a essa coleção de acontecimentos questionáveis que chamamos de amizade.</p>
+<p>Também fico muito feliz por ter você na vida do Misaki. Não vou fazer um discurso inteiro sobre isso porque ele provavelmente ficaria insuportável se descobrisse que estou sendo sentimental a respeito, mas é genuinamente especial ver duas pessoas de quem gosto compartilhando a vida. Você já era alguém importante para mim antes de se tornar meu cunhado oficial, então não posso dizer que ganhei um amigo de presente com esse relacionamento. Acho que ganhei foi mais uma desculpa para implicar com você e, agora, o direito oficial de fazer isso em reuniões de família novamente. Como sempre dissemos, estava escrito em algum lugar.</p>
+<p>Quero que você aproveite muito seu aniversário e que nunca se esqueça de reservar um pouco de espaço para si mesmo em meio a todas as responsabilidades, planos e preocupações. Que consiga reconhecer suas próprias conquistas, mesmo aquelas que parecem pequenas, e que tenha ao seu redor pessoas que saibam valorizar quem você é. Você tem muita coisa boa pela frente, Kiel, e espero que este novo ano lhe permita descobrir ainda mais possibilidades do que imagina.</p>
+<p>Feliz vida, cunhado! Amo muito você e torço para que nunca lhe faltem motivos para celebrar.</p>
+<p>Obrigado pela amizade, pelas risadas e por ser essa pessoa tão querida na minha vida.</p>
+<p class="ps">E, por favor, atualize o sistema antes de dormir. Não quero precisar explicar para a Alexa como reiniciar você no meio do próximo ano. ;)</p>
+<p>Com carinho, Miyako.<br>Teu cunhado favorito. (E O ÚNICO).</p>
+</article>
+</section></main>
+<script>
+const $=i=>document.getElementById(i),c=$("c"),x=c.getContext("2d");
+const lines=["> Iniciando KielOS...","> Humano: 50% ✔","> Robô: 50% ✔","> Cunhado: 100% ✔","> Aniversário detectado 🎉","> Alerta: braço robótico descalibrado"];
+let i=0;(function boot(){if(i<lines.length){$("log").textContent+=lines[i++]+"\n";setTimeout(boot,600)}else $("start").hidden=false})();
+const items=[["🎂","Bolo instalado! A Alexa roubou a bateria. Pegue o 🔋."],["🔋","Bateria cheia! Falta o mais importante: o 💌."],["💌",""]];
+let n=0,held=false,t={x:180,y:200},h={x:180,y:200},it={x:70,y:80},done=false;
+const core={x:300,y:90},base={x:180,y:420},L=215;
+function point(e){const r=c.getBoundingClientRect();t={x:(e.clientX-r.left)*360/r.width,y:(e.clientY-r.top)*420/r.height}}
+c.onpointerdown=e=>{c.setPointerCapture(e.pointerId);point(e)};c.onpointermove=point;
+let ac,hp=12;
+function beep(f){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();const o=ac.createOscillator(),g=ac.createGain();o.type="square";o.frequency.value=f;g.gain.value=.05;o.connect(g);g.connect(ac.destination);o.start();o.stop(ac.currentTime+.12)}catch(e){}}
+function confetti(){if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;for(let k=0;k<60;k++){const s=document.createElement("span");s.textContent=["🎉","🤖","✨","🎂"][k%4];s.style.cssText="position:fixed;top:-40px;pointer-events:none;left:"+Math.random()*95+"vw";document.body.append(s);s.animate([{transform:"translateY(0)"},{transform:"translateY(110vh) rotate(360deg)"}],{duration:2000+Math.random()*2000,delay:Math.random()*800,fill:"forwards"}).onfinish=()=>s.remove()}}
+function boss(){done=true;$("s2").hidden=true;$("s4").hidden=false;scrollTo(0,0)}
+function letter(){done=true;$("s2").hidden=true;$("s4").hidden=true;$("s3").hidden=false;scrollTo(0,0);confetti();[523,659,784,1047].forEach((f,k)=>setTimeout(()=>beep(f),k*150))}
+$("boss").onclick=()=>{hp--;$("hp").value=hp;beep(150+hp*30);if(hp==8)$("say").textContent="“Tocando: parabéns… para outra pessoa.”";if(hp==4)$("say").textContent="“Kiel, podemos conversar sobre isso?”";if(!hp)letter()};
+function emo(s,p,z){x.font=z+"px sans-serif";x.textAlign="center";x.textBaseline="middle";x.fillText(s,p.x,p.y)}
+function draw(){if(done)return;
+h.x+=(t.x-h.x)*.15;h.y+=(t.y-h.y)*.15;
+let dx=h.x-base.x,dy=h.y-base.y,d=Math.min(Math.hypot(dx,dy),2*L-1),a=Math.atan2(dy,dx),b=Math.acos(d/(2*L));
+const elbow={x:base.x+L*Math.cos(a-b),y:base.y+L*Math.sin(a-b)},tip={x:base.x+d*Math.cos(a),y:base.y+d*Math.sin(a)};
+if(!held&&Math.hypot(tip.x-it.x,tip.y-it.y)<28)held=true;
+if(held){it={x:tip.x,y:tip.y};if(Math.hypot(it.x-core.x,it.y-core.y)<35){held=false;n++;beep(500+n*200);if(n==3)return boss();$("msg").textContent=items[n-1][1];it=n==1?{x:60,y:250}:{x:90,y:60}}}
+x.clearRect(0,0,360,420);
+x.strokeStyle="#38e1ff";x.lineWidth=2;x.beginPath();x.arc(core.x,core.y,36,0,7);x.stroke();emo("⚡",core,34);
+x.lineCap="round";x.lineWidth=18;x.strokeStyle="#8aa4c8";x.beginPath();x.moveTo(base.x,base.y);x.lineTo(elbow.x,elbow.y);x.stroke();
+x.strokeStyle="#38e1ff";x.lineWidth=13;x.beginPath();x.moveTo(elbow.x,elbow.y);x.lineTo(tip.x,tip.y);x.stroke();
+x.fillStyle="#ff5ca8";for(const p of[base,elbow,tip]){x.beginPath();x.arc(p.x,p.y,11,0,7);x.fill()}
+emo(items[n][0],it,38);requestAnimationFrame(draw)}
+$("start").onclick=()=>{$("s1").hidden=true;$("s2").hidden=false;draw()};
+$("skip").onclick=letter;
+</script></body></html>
